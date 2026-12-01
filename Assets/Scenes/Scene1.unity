@@ -287,6 +287,41 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &1821995665 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6642558651606016642, guid: af9eb3369e2b3f24a9428cc64e5e6c80, type: 3}
+  m_PrefabInstance: {fileID: 495842716111587412}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1821995666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1821995665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b2a4a36b8b6bf34cbee92e6dd4b18c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
+  rb: {fileID: 1821995667}
+  moveAction:
+    m_Name: Move
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 5db85c62-1f06-45ac-8a67-935522aff467
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
+  moveValue: {x: 0, y: 0}
+  moveSpeed: 2
+--- !u!50 &1821995667 stripped
+Rigidbody2D:
+  m_CorrespondingSourceObject: {fileID: 8020232072025936750, guid: af9eb3369e2b3f24a9428cc64e5e6c80, type: 3}
+  m_PrefabInstance: {fileID: 495842716111587412}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &495842716111587412
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -342,7 +377,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6642558651606016642, guid: af9eb3369e2b3f24a9428cc64e5e6c80, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1821995666}
   m_SourcePrefab: {fileID: 100100000, guid: af9eb3369e2b3f24a9428cc64e5e6c80, type: 3}
 --- !u!1001 &7100975480272256300
 PrefabInstance:
