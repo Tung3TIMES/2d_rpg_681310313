@@ -5,11 +5,17 @@ public class CameraController : MonoBehaviour
     [SerializeField]
     private Camera cam;
 
-
+    [SerializeField]
     private Transform target;
 
     public static CameraController instance;
 
+  
+   
+    
+    
+    
+    
     private void Awake()
     {
         instance = this;
@@ -28,6 +34,6 @@ public class CameraController : MonoBehaviour
 
     private void LateUpdate()
     {
-        cam.transform.position = new Vector3(target.position.x, target.position.y, target.position.z);
+        cam.transform.position = new Vector3(target.position.x, target.position.y,cam.transform.position.z);
     }
 }
