@@ -6,22 +6,19 @@ public class AreaExit : MonoBehaviour
     private GameObject spawnPoint;
     public GameObject SpawnPoint { get { return spawnPoint; } }
 
-
     [SerializeField]
     private string newScene;
 
     [SerializeField]
-    private int enterPoint;
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private int enterPointId;
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        
+        if (collision.gameObject.tag == "Player")
+        {
+            SceneManager.LoadScene(newScene);
+            Setting.enterPointId = enterPointId;
+            Setting.isWarping = true;
+        }
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }

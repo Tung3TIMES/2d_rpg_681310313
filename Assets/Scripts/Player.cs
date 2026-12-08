@@ -31,7 +31,7 @@ public class Player : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Move");
     }
 
-    // Update is called once per frame
+
     void Update()
     {
         Move();
