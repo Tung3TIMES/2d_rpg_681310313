@@ -24,6 +24,7 @@ public class CameraController : MonoBehaviour
     void Start()
     {
         cam = Camera.main;
+        target = MapManager.instance.Player.transform;
     }
 
     

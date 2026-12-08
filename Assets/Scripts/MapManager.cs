@@ -13,10 +13,39 @@ public class MapManager : MonoBehaviour
 
     public static MapManager instance;
 
-    private void Awake()
+    [SerializeField]
+    private GameObject playerPrefab;
+
+    [SerializeField]
+    private AreaExit[] areaExits;
+    public AreaExit[] AreaExits { get { return areaExits; } }
+
+    private void GeneratePlayer()
     {
-        instance = this; 
+        GameObject playerObj = Instantiate(playerPrefab);
+        player = playerObj.GetComponent<Player>();
+
+        Settings.isNewGame = false;
     }
+
+    
+
+    void Awake()
+    {
+        instance = this;
+
+        if (Settings.isNewGame)
+            GeneratePlayer();
+        else
+            player = FindPlayer();
+    }
+
+    public Player FindPlayer()
+    {
+        return FindAnyObjectByType<Player>();
+    }
+
+    
 }
 
 
